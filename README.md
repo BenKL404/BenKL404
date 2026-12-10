@@ -88,7 +88,7 @@ Je conçois et je livre des logiciels complets, de l'analyse du besoin jusqu'à 
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://lkvault.lkfondation.com"><img src="./assets/lkvault.png" width="100%" alt="LK Vault - liste des serveurs SSH"/></a>
+      <a href="https://lkvault.lkfondation.com"><img src="./assets/image.png" width="100%" alt="LK Vault - liste des serveurs SSH"/></a>
       <h3>LK Vault</h3>
       <p>Client SSH / SFTP / VNC local-first : coffre-fort chiffré sur la machine (AES-256-GCM), terminal multi-onglets, éditeur Monaco intégré au SFTP, snippets et macros diffusables sur plusieurs serveurs, copilote IA contextuel. Windows, macOS et Linux.</p>
       <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron"/>
